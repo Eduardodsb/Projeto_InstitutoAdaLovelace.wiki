@@ -13,7 +13,7 @@ Equipe
    </td>
   </tr>
   <tr>
-   <td>Eduardo
+   <td>Eduardo Barbosa
    </td>
    <td>Desenvolvedor
    </td>
@@ -21,7 +21,7 @@ Equipe
    </td>
   </tr>
   <tr>
-   <td>Rafael
+   <td>Rafael Cardoso
    </td>
    <td>Gerente/Desenvolvedor
    </td>
@@ -29,7 +29,7 @@ Equipe
    </td>
   </tr>
   <tr>
-   <td>Tainá
+   <td>Tainá Lima
    </td>
    <td>Desenvolvedor
    </td>
@@ -37,7 +37,7 @@ Equipe
    </td>
   </tr>
   <tr>
-   <td>Ricardo
+   <td>Ricardo Bayer
    </td>
    <td>Desenvolvedor
    </td>
