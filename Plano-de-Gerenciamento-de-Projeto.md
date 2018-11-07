@@ -10,44 +10,15 @@
 <p style="color: red; font-weight: bold">>>>>> PLEASE check and correct alert issues and delete this message and the inline alerts.<hr></p>
 
 
+| ![logo_final](https://user-images.githubusercontent.com/33110840/48164792-b9023180-e2ca-11e8-9cf4-bb916ecd8d60.png) | Plano de Gerenciamento de Projeto | 
+| :---: | :---: |
+| <strong>Data:</strong> 17/09/2018 | <strong>Objetivo Estratégico:</strong>  Gerenciamento dos dados administrativos do Instituto Ada Lovelace.| 
+| <strong>ID:</strong> 1000 | <strong>Nome do Projeto:</strong> sigAda - Sistema de Gerenciamento do Ada |
+| <strong>CC:</strong> Paulo Pires | <strong>Cliente:</strong> Instituto Ada Lovelace |
+| <strong>Patrocinador:</strong> UFRJ | <strong>Gerente de Projeto:</strong> Rafael Cardoso |
 
-<table>
-  <tr>
-   <td colspan="2" >
-   </td>
-   <td colspan="2" ><strong>Plano de Gerenciamento de Projeto</strong>
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Data: </strong>17/09/2018
-   </td>
-   <td colspan="3" ><strong>Objetivo Estratégico:</strong> Gerenciamento dos dados administrativos do Instituto Ada Lovelace.
-   </td>
-  </tr>
-  <tr>
-   <td><strong>ID: </strong>1000
-   </td>
-   <td colspan="3" ><strong>Nome do Projeto:</strong> sigAda - Sistema de Gerenciamento do Ada
-   </td>
-  </tr>
-  <tr>
-   <td><strong>CC: </strong>Paulo Pires
-   </td>
-   <td colspan="3" ><strong>Cliente: </strong>Instituto Ada Lovelace
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Patrocinador: </strong>UFRJ
-   </td>
-   <td colspan="3" ><strong>Gerente de Projeto: </strong>Rafael Cardoso
-   </td>
-  </tr>
-</table>
-
-
-
-
-# 1.  Histórico de Versão
+1.  
+Histórico de Versão
 
 <table>
   <tr>
@@ -85,58 +56,58 @@
 
 
 
-# 2.  Introdução 
-##     2.1.  Descrição do Projeto
+1.  Introdução 
+    1.  Descrição do Projeto
 
 Sistema de gerenciamento de dados administrativos da instituição de ensino Ada Lovelace. 
 
 
 
-##     2.2.  Justificativa
+    1.  Justificativa
 
 Ineficácia do atual sistema utilizado pela instituição Ada Lovelace. 
 
 
 
-##     2.3.  Benefícios
+    1.  Benefícios
 
 O projeto busca trazer para o Instituto Ada Lovelace o conforto de utilizar um sistema informatizado, de maneira que o acesso aos dados sejam feitos de maneira rápida. Ademais, com o sistema é possível manter os dados por mais tempo e de forma segura, e visualizá-los de modo que seja possível tomar decisões eficientes baseadas nos dados.
 
 
 
-##     2.4.  Objetivos
+    1.  Objetivos
 
 O projeto tem como objetivo gerar um sistema que gerencie os dados administrativos relacionado aos alunos, funcionários, suas relações com as diversas características dos ambientes escolares, como turmas, disciplinas, extensões e outros. Além disso, há o controle da entrada e saída de produtos comprados pelo Instituto, bem como o controle de bibliotecas e refeitórios.
 
 
 
-# 3.  Gerenciamento do Tempo  
-##     3.1.  Estratégia de Condução 
+1.  Gerenciamento do Tempo  
+    1.  Estratégia de Condução 
 
 O cronograma do projeto será gerado no Pipefy[^1]. As tarefas, descrições e prazos poderão ser visualizadas nesta ferramenta. O cronograma será atualizado semanalmente com as modificações feitas pela equipe. Caso necessário, o replanejamento das tarefas semanais será alterado. Essa ferramenta também gera relatórios e métricas, que permitem um melhor planejamento e visualização do projeto por parte do gerente de projetos e da equipe.
 
 
 
-##     3.2.  Cronograma de Marcos 
+    1.  Cronograma de Marcos 
 
 O cronograma de marcos pode ser visualizado no seguinte link: [https://app.pipefy.com/pipes/592052/metrics](https://app.pipefy.com/pipes/592052/metrics)
 
 
 
-##     3.3.  Cronograma do Projeto
+    1.  Cronograma do Projeto
 
 O cronograma do projeto pode ser acompanhado no seguinte link: [https://app.pipefy.com/pipes/592052](https://app.pipefy.com/pipes/592052)
 
 
 
-# 4.  Gerenciamento do Custo
-##     4.1.  Estratégia de Condução
+1.  Gerenciamento do Custo
+    1.  Estratégia de Condução
 
 O planejamento de custo será realizado na planilha abaixo e revisado semanalmente. Alterações no custo de recursos humanos e materiais serão feitas, caso seja necessário.
 
 
 
-##     4.2.  Orçamento do Projeto
+    1.  Orçamento do Projeto
 
 <table>
   <tr>
@@ -509,14 +480,14 @@ O planejamento de custo será realizado na planilha abaixo e revisado semanalmen
 
 
 
-# 5.  Gerenciamento da Qualidade
-##     5.1.  Estratégia de Condução
+1.  Gerenciamento da Qualidade
+    1.  Estratégia de Condução
 
 A garantia de qualidade será realizada observando os critérios de qualidade e aplicando as devidas correções até que esteja de acordo com os critérios adequados. 
 
 
 
-##     5.2.  Indicadores de Qualidade
+    1.  Indicadores de Qualidade
 
 <table>
   <tr>
@@ -767,8 +738,8 @@ integridade do sistema
 
 
 
-# 6.  Gerenciamento das Aquisições
-##     6.1.  Estratégia de Condução
+1.  Gerenciamento das Aquisições
+    1.  Estratégia de Condução
 
 Será feita aquisições de serviços virtuais e físicos, como cursos para os treinamentos, licença de softwares e contratação de funcionários terceirizados, caso necessário. Para tal, o funcionário que deseja algum serviço/material deve notificar o gerente do projeto, e este analisar a viabilidade dessa aquisição e, caso seja viável,  deve elaborar  um Protocolo de Aquisição (PA), a fim de acompanhar a execução/entrega dos serviços/produtos contratados. 
 
@@ -975,14 +946,14 @@ Será feita aquisições de serviços virtuais e físicos, como cursos para os t
 
 
 
-# 7.  Gerenciamento de Riscos 
-##     7.1.  Estratégia de Condução
+1.  Gerenciamento de Riscos 
+    1.  Estratégia de Condução
 
 Será feito um levantamento dos riscos que podem ocorrer ao longo do projeto. Novos riscos podem ser adicionados caso, seja necessário. A estimativa da probabilidade e o impacto desses riscos para o desenvolvimento do projeto serão analisados e atualizados conforme for necessário.
 
 
 
-##     7.2.  Registro de Riscos
+    1.  Registro de Riscos
 
 <table>
   <tr>
@@ -1219,16 +1190,17 @@ Solução do problema avaliando erros
 
 
 
-# 8.  Gerenciamento das Comunicações
+1.  Gerenciamento das Comunicações
 
 
 
-##     8.1.  Introdução
+    1.  
+Introdução
 Será feito um levantamento das informações necessárias às partes interessadas envolvidas no projeto, bem como o meio pelo qual tais informações serão transmitidas, gerando, assim, um retorno rápido e prático para a tomada de decisão do projeto. Essas informações estarão disponíveis no Plano de Comunicação que será atualizado conforme a necessidade.
 
 
 
-##     8.2.  Plano de Comunicação Interno
+    1.  Plano de Comunicação Interno
 
 A comunicação entre os membros da equipe ocorrerá diariamente através das ferramentas apresentadas na tabela abaixo. Além disso, reuniões semanais serão marcadas no Telegram e realizadas via chamadas no Discord para um melhor gerenciamento do projeto.
 
@@ -1381,7 +1353,8 @@ A comunicação entre os membros da equipe ocorrerá diariamente através das fe
 
 
 
-##     8.3.  Plano de Comunicação Externo
+    1.  
+Plano de Comunicação Externo
 As reuniões mensais com o cliente serão marcadas através do Telegram ou via Email e, além disso, relatórios referente às atividades, assim como a ata, serão apresentados e disponibilizados para o cliente.
 
 
@@ -1491,14 +1464,14 @@ As reuniões mensais com o cliente serão marcadas através do Telegram ou via E
 
 
 
-# 9.  Gerenciamento das Partes Interessadas
-##     9.1.  Estratégia de Condução
+1.  Gerenciamento das Partes Interessadas
+    1.  Estratégia de Condução
 
 No Registro das Partes Interessadas será especificado os indivíduos que necessitam de alguma informação relevante para o desenvolvimento da sua atividade.
 
 
 
-##     9.2.  Registro das Partes Interessadas
+    1.  Registro das Partes Interessadas
 
 <table>
   <tr>
