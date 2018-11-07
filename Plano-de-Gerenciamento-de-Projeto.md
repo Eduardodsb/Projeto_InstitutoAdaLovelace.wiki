@@ -11,7 +11,7 @@
 
 
 | ![logo_final](https://user-images.githubusercontent.com/33110840/48164792-b9023180-e2ca-11e8-9cf4-bb916ecd8d60.png) | Plano de Gerenciamento de Projeto | 
-| :---: | :---: |
+| --- | --- |
 | <strong>Data:</strong> 17/09/2018 | <strong>Objetivo Estratégico:</strong>  Gerenciamento dos dados administrativos do Instituto Ada Lovelace.| 
 | <strong>ID:</strong> 1000 | <strong>Nome do Projeto:</strong> sigAda - Sistema de Gerenciamento do Ada |
 | <strong>CC:</strong> Paulo Pires | <strong>Cliente:</strong> Instituto Ada Lovelace |
