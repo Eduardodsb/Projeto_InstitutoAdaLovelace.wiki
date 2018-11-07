@@ -3,6 +3,9 @@ Bem-vindo à wiki do Projeto_InstitutoAdaLovelace!
 
 Aqui estão organizados todos os Templates e Planos para o projeto elaborados por membros da MinervaSolutions - grupo de estudantes do 5º período da turma 2018/2 de Fundamentos da Engenharia de Software da Universidade Federal do Rio de Janeiro.
 
+# Objetivo
+O projeto tem como objetivo gerar um sistema que gerencie os dados administrativos relacionado aos alunos, funcionários, suas relações com as diversas características dos ambientes escolares, como turmas, disciplinas, extensões e outros. Além disso, há o controle da entrada e saída de produtos comprados pelo Instituto, bem como o controle de bibliotecas e refeitórios.
+
 # Equipe
 <table>
   <tr>
