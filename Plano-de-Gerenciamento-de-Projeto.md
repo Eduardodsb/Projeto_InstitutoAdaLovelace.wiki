@@ -1,15 +1,3 @@
-<p style="color: red; font-weight: bold">>>>>>  gd2md-html alert:  ERRORs: 0; WARNINGs: 0; ALERTS: 5.</p>
-<ul style="color: red; font-weight: bold"><li>See top comment block for details on ERRORs and WARNINGs. <li>In the converted Markdown or HTML, search for inline alerts that start with >>>>>  gd2md-html alert:  for specific instances that need correction.</ul>
-
-<p style="color: red; font-weight: bold">Links to alert messages:</p><a href="#gdcalert1">alert1</a>
-<a href="#gdcalert2">alert2</a>
-<a href="#gdcalert3">alert3</a>
-<a href="#gdcalert4">alert4</a>
-<a href="#gdcalert5">alert5</a>
-
-<p style="color: red; font-weight: bold">>>>>> PLEASE check and correct alert issues and delete this message and the inline alerts.<hr></p>
-
-
 | ![logo_final](https://user-images.githubusercontent.com/33110840/48164792-b9023180-e2ca-11e8-9cf4-bb916ecd8d60.png) | Plano de Gerenciamento de Projeto | 
 | --- | --- |
 | <strong>Data:</strong> 17/09/2018 | <strong>Objetivo Estratégico:</strong>  Gerenciamento dos dados administrativos do Instituto Ada Lovelace.| 
@@ -19,38 +7,12 @@
 
 # 1.  Histórico de Versão
 
-<table>
-  <tr>
-   <td><strong>Data</strong>
-   </td>
-   <td><strong>Versão</strong>
-   </td>
-   <td><strong>Descrição</strong>
-   </td>
-   <td><strong>Autor(es)</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>22/10/2018
-   </td>
-   <td>1.0
-   </td>
-   <td>Abertura do Documento
-   </td>
-   <td>Eduardo, Rafael , Tainá e Ricardo
-   </td>
-  </tr>
-  <tr>
-   <td>07/11/2018
-   </td>
-   <td>1.1
-   </td>
-   <td>Inclusão da tabela de histórico de versão
-   </td>
-   <td>Eduardo
-   </td>
-  </tr>
-</table>
+|||||
+|--- |--- |--- |--- |
+|Data|Versão|Descrição|Autor(es)|
+|22/10/2018|1.0|Abertura do Documento|Eduardo, Rafael , Tainá e Ricardo|
+|07/11/2018|1.1|Inclusão da tabela de histórico de versão|Eduardo|
+
 
 
 
@@ -108,373 +70,35 @@ O planejamento de custo será realizado na planilha abaixo e revisado semanalmen
 
 ##     4.2.  Orçamento do Projeto
 
-<table>
-  <tr>
-   <td>
-#
-   </td>
-   <td>Categoria
-   </td>
-   <td>CC
-   </td>
-   <td>Tarefa Total (h)
-   </td>
-   <td>Custo/hora (R$)
-   </td>
-   <td>Total (R$)
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>1
-   </td>
-   <td><strong>Gerente do Projeto</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>120</strong>
-   </td>
-   <td><strong>25,00</strong>
-   </td>
-   <td><strong>3.000,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>2
-   </td>
-   <td><strong>Líder do Projeto</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>120</strong>
-   </td>
-   <td><strong>           25,00</strong>
-   </td>
-   <td><strong>3.000,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>3
-   </td>
-   <td><strong>Engenheiro de Software</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>120</strong>
-   </td>
-   <td><strong>25,00</strong>
-   </td>
-   <td><strong>2.600,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>4
-   </td>
-   <td><strong>Desenvolvedor Jr</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>100</strong>
-   </td>
-   <td><strong>25,00</strong>
-   </td>
-   <td><strong>2.500,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>5
-   </td>
-   <td><strong>Designer</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>80</strong>
-   </td>
-   <td><strong>25,00</strong>
-   </td>
-   <td><strong>2.000,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>6
-   </td>
-   <td><strong>Analista de Sistemas Jr</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>100</strong>
-   </td>
-   <td><strong>25,00</strong>
-   </td>
-   <td><strong>2.500,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>7
-   </td>
-   <td><strong>Testador/Documentador</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>50</strong>
-   </td>
-   <td><strong>15,00</strong>
-   </td>
-   <td><strong>1.600,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>8
-   </td>
-   <td><strong>Custo de Software</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-   <td><strong>100,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>9
-   </td>
-   <td><strong>Custo de Hardware</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>10
-   </td>
-   <td><strong>Treinamentos</strong>
-   </td>
-   <td><strong>Paulo Pires</strong>
-   </td>
-   <td><strong>4</strong>
-   </td>
-   <td><strong>250</strong>
-   </td>
-   <td><strong>1.000,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>11
-   </td>
-   <td><strong>Viagens</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>12
-   </td>
-   <td><strong>Total</strong>
-   </td>
-   <td><strong>-</strong>
-   </td>
-   <td><strong>694</strong>
-   </td>
-   <td><strong>415,00</strong>
-   </td>
-   <td><strong>18.300,00</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-</table>
+|||||||
+|--- |--- |--- |--- |--- |--- |
+|#|Categoria|CC|Tarefa Total (h)|Custo/hora (R$)|Total (R$)|
+|||||||
+|1|Gerente do Projeto|Paulo Pires|120|25,00|3.000,00|
+|||||||
+|2|Líder do Projeto|Paulo Pires|120|25,00|3.000,00|
+|||||||
+|3|Engenheiro de Software|Paulo Pires|120|25,00|2.600,00|
+|||||||
+|4|Desenvolvedor Jr|Paulo Pires|100|25,00|2.500,00|
+|||||||
+|5|Designer|Paulo Pires|80|25,00|2.000,00|
+|||||||
+|6|Analista de Sistemas Jr|Paulo Pires|100|25,00|2.500,00|
+|||||||
+|7|Testador/Documentador|Paulo Pires|50|15,00|1.600,00|
+|||||||
+|8|Custo de Software|Paulo Pires|-|-|100,00|
+|||||||
+|9|Custo de Hardware|Paulo Pires|-|-|-|
+|||||||
+|10|Treinamentos|Paulo Pires|4|250|1.000,00|
+|||||||
+|11|Viagens|-|-|-|-|
+|||||||
+|12|Total|-|694|415,00|18.300,00|
+|||||||
+
 
 
 
@@ -488,251 +112,29 @@ A garantia de qualidade será realizada observando os critérios de qualidade e 
 
 ##     5.2.  Indicadores de Qualidade
 
-<table>
-  <tr>
-   <td>
-Requisitos de Qualidade
-   </td>
-   <td>Parâmetro
-   </td>
-   <td>Tolerância
-   </td>
-   <td>Medição
-   </td>
-   <td>Impactos da não-conformidade
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Cronograma 
-   </td>
-   <td>Cronograma original
-   </td>
-   <td>15 % do tempo 
-   </td>
-   <td>Semanalmente 
-   </td>
-   <td>Atraso no projeto como um todo
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Custo
-   </td>
-   <td>2287,50
-   </td>
-   <td>10 % do custo
-   </td>
-   <td>Semanalmente 
-   </td>
-   <td>Aumento nos gastos gerais
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Segurança
-   </td>
-   <td>Proteção dos dados
-   </td>
-   <td>0%
-   </td>
-   <td>Semanalmente
-   </td>
-   <td>Coloca em risco os dados do sistema
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Confiabilidade
-   </td>
-   <td>Manter a integridade dos dados
-   </td>
-   <td>0%
-   </td>
-   <td>Semanalmente
-   </td>
-   <td>Coloca em risco a
-<p>
-integridade do sistema
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Funcionabilidade
-   </td>
-   <td>Prover as funcionalidades propostas
-   </td>
-   <td>0%
-   </td>
-   <td>Semanalmente
-   </td>
-   <td>Coloca em risco a confiabilidade e a segurança do sistema
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Usabilidade
-   </td>
-   <td>Facilidade no uso
-   </td>
-   <td>10%
-   </td>
-   <td>Mensalmente
-   </td>
-   <td>Coloca em risco a utilidade do sistema
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Eficiência
-   </td>
-   <td>Performance aceitável  
-   </td>
-   <td>0%
-   </td>
-   <td>Semanalmente
-   </td>
-   <td>Coloca em risco a Usabilidade  do sistema
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Manutenibilidade
-   </td>
-   <td>Código fonte legível e organizado; Utilização de design patterns
-   </td>
-   <td>5%
-   </td>
-   <td>Semanalmente
-   </td>
-   <td>Coloca em risco o cronograma
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>Portabilidade
-   </td>
-   <td>Fornecer acesso ao sistema por meio de qualquer sistema operacional
-   </td>
-   <td>Ao menos Linux e Windows
-   </td>
-   <td>Mensalmente
-   </td>
-   <td>Impacta a aderência do sistema por parte do público-alvo
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-</table>
+||||||
+|--- |--- |--- |--- |--- |
+|Requisitos de Qualidade|Parâmetro|Tolerância|Medição|Impactos da não-conformidade|
+||||||
+|Cronograma|Cronograma original|15 % do tempo|Semanalmente|Atraso no projeto como um todo|
+||||||
+|Custo|2287,50|10 % do custo|Semanalmente|Aumento nos gastos gerais|
+||||||
+|Segurança|Proteção dos dados|0%|Semanalmente|Coloca em risco os dados do sistema|
+||||||
+|Confiabilidade|Manter a integridade dos dados|0%|Semanalmente|Coloca em risco a integridade do sistema|
+||||||
+|Funcionabilidade|Prover as funcionalidades propostas|0%|Semanalmente|Coloca em risco a confiabilidade e a segurança do sistema|
+||||||
+|Usabilidade|Facilidade no uso|10%|Mensalmente|Coloca em risco a utilidade do sistema|
+||||||
+|Eficiência|Performance aceitável|0%|Semanalmente|Coloca em risco a Usabilidade  do sistema|
+||||||
+|Manutenibilidade|Código fonte legível e organizado; Utilização de design patterns|5%|Semanalmente|Coloca em risco o cronograma|
+||||||
+|Portabilidade|Fornecer acesso ao sistema por meio de qualquer sistema operacional|Ao menos Linux e Windows|Mensalmente|Impacta a aderência do sistema por parte do público-alvo|
+||||||
+
 
 
 
@@ -746,201 +148,21 @@ Será feita aquisições de serviços virtuais e físicos, como cursos para os t
 
 ##     6.2.  Lista de Aquisições
 
-<table>
-  <tr>
-   <td>
-#
-   </td>
-   <td>Fornecedor
-   </td>
-   <td>Item
-   </td>
-   <td>Qtde
-   </td>
-   <td>Preço
-   </td>
-   <td>Total
-   </td>
-   <td>Modo de contratação e comentários
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>1
-   </td>
-   <td>Udemy
-   </td>
-   <td>Curso Online de SQL
-   </td>
-   <td>1
-   </td>
-   <td>R$25,00
-   </td>
-   <td>R$25,00
-   </td>
-   <td>-
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>2
-   </td>
-   <td>Udemy
-   </td>
-   <td>Curso Online de MySQL
-   </td>
-   <td>1
-   </td>
-   <td>R$25,00
-   </td>
-   <td>R$25,00
-   </td>
-   <td>-
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>3
-   </td>
-   <td>Udemy
-   </td>
-   <td>Curso Online de Designer Gráfico
-   </td>
-   <td>1
-   </td>
-   <td>R$25,00
-   </td>
-   <td>R$25,00
-   </td>
-   <td>-
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>4
-   </td>
-   <td>Udemy
-   </td>
-   <td>Curso Online de Planejamento e Gestão de Projetos
-   </td>
-   <td>1
-   </td>
-   <td>R$135,00
-   </td>
-   <td>R$135,00
-   </td>
-   <td>-
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>5
-   </td>
-   <td>Trainning Education Services
-   </td>
-   <td>Curso Online Scrum
-   </td>
-   <td>1
-   </td>
-   <td>R$790,00
-   </td>
-   <td>R$790,00
-   </td>
-   <td>-
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-</table>
+||||||||
+|--- |--- |--- |--- |--- |--- |--- |
+|#|Fornecedor|Item|Qtde|Preço|Total|Modo de contratação e comentários|
+||||||||
+|1|Udemy|Curso Online de SQL|1|R$25,00|R$25,00|-|
+||||||||
+|2|Udemy|Curso Online de MySQL|1|R$25,00|R$25,00|-|
+||||||||
+|3|Udemy|Curso Online de Designer Gráfico|1|R$25,00|R$25,00|-|
+||||||||
+|4|Udemy|Curso Online de Planejamento e Gestão de Projetos|1|R$135,00|R$135,00|-|
+||||||||
+|5|Trainning Education Services|Curso Online Scrum|1|R$790,00|R$790,00|-|
+||||||||
+
 
 
 
@@ -954,237 +176,25 @@ Será feito um levantamento dos riscos que podem ocorrer ao longo do projeto. No
 
 ##     7.2.  Registro de Riscos
 
-<table>
-  <tr>
-   <td>
-#
-   </td>
-   <td>Risco
-   </td>
-   <td>Probabilidade
-   </td>
-   <td>Impacto
-   </td>
-   <td>Exposição
-   </td>
-   <td>Plano de Resposta
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>1
-   </td>
-   <td>Inviabilidade de uma pessoa chave
-   </td>
-   <td>Moderada
-   </td>
-   <td>Grave
-   </td>
-   <td>Atraso do cronograma
-   </td>
-   <td>Dependendo do tempo e motivos dessa inviabilidade e a carga de trabalho que este possuía, contratar outra pessoa ou remanejar suas tarefas para outros funcionários
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>2
-   </td>
-   <td>Falha de energia
-   </td>
-   <td>Baixo
-   </td>
-   <td>Moderado
-   </td>
-   <td>Atraso do cronograma
-   </td>
-   <td>Continuar o desenvolvimento do projeto remotamente
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>3
-   </td>
-   <td>Falta de pagamento do cliente
-   </td>
-   <td>Baixa
-   </td>
-   <td>Grave
-   </td>
-   <td>Atraso do cronograma
-<p>
-Falta de pagamento dos funcionários e serviços
-   </td>
-   <td>Entrada com uma ação judicial por quebra de contrato 
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>4
-   </td>
-   <td>Quebra de equipamentos
-   </td>
-   <td>Moderada
-   </td>
-   <td>Moderado
-   </td>
-   <td>Atraso do cronograma 
-   </td>
-   <td>Substituição do equipamento defeituoso
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>5
-   </td>
-   <td>Corrupção de dados/sistema
-   </td>
-   <td>Baixa
-   </td>
-   <td>Grave
-   </td>
-   <td>Atraso do cronograma
-   </td>
-   <td>Recuperação de dados através do backup
-<p>
-Solução do problema avaliando erros
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>6
-   </td>
-   <td>Dessincronização dos times
-   </td>
-   <td>Alta
-   </td>
-   <td>Moderado
-   </td>
-   <td>Coloca em risco a qualidade do sistema
-   </td>
-   <td>Realocação dos times
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>7
-   </td>
-   <td>Perda de conexão da internet
-   </td>
-   <td>Alta
-   </td>
-   <td>Grave
-   </td>
-   <td>Impossibilita o acesso a dados/informações remotos e comunicação entre as partes interessadas por meio da internet
-   </td>
-   <td>Contratação de plano de internet auxiliar. 
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-</table>
+|||||||
+|--- |--- |--- |--- |--- |--- |
+|#|Risco|Probabilidade|Impacto|Exposição|Plano de Resposta|
+|||||||
+|1|Inviabilidade de uma pessoa chave|Moderada|Grave|Atraso do cronograma|Dependendo do tempo e motivos dessa inviabilidade e a carga de trabalho que este possuía, contratar outra pessoa ou remanejar suas tarefas para outros funcionários|
+|||||||
+|2|Falha de energia|Baixo|Moderado|Atraso do cronograma|Continuar o desenvolvimento do projeto remotamente|
+|||||||
+|3|Falta de pagamento do cliente|Baixa|Grave|Atraso do cronograma Falta de pagamento dos funcionários e serviços|Entrada com uma ação judicial por quebra de contrato|
+|||||||
+|4|Quebra de equipamentos|Moderada|Moderado|Atraso do cronograma|Substituição do equipamento defeituoso|
+|||||||
+|5|Corrupção de dados/sistema|Baixa|Grave|Atraso do cronograma|Recuperação de dados através do backup Solução do problema avaliando erros|
+|||||||
+|6|Dessincronização dos times|Alta|Moderado|Coloca em risco a qualidade do sistema|Realocação dos times|
+|||||||
+|7|Perda de conexão da internet|Alta|Grave|Impossibilita o acesso a dados/informações remotos e comunicação entre as partes interessadas por meio da internet|Contratação de plano de internet auxiliar.|
+|||||||
+
 
 
 
@@ -1203,150 +213,20 @@ Será feito um levantamento das informações necessárias às partes interessad
 A comunicação entre os membros da equipe ocorrerá diariamente através das ferramentas apresentadas na tabela abaixo. Além disso, reuniões semanais serão marcadas no Telegram e realizadas via chamadas no Discord para um melhor gerenciamento do projeto.
 
 
-<table>
-  <tr>
-   <td>#
-   </td>
-   <td>Logo
-   </td>
-   <td>Ferramenta
-   </td>
-   <td>Descrição
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>1
-   </td>
-   <td>
+|||||
+|--- |--- |--- |--- |
+|#|Logo|Ferramenta|Descrição|
+|||||
+|1|FOTO|Telegram|Utilizado para mensagens rápidas, fixar mensagens importantes,  guardar links importantes e marcar reuniões.|
+|||||
+|2|FOTO|Drive|Utilizado para guardar a documentação, planilhas, tabelas, resumos, relatórios, entre outros.|
+|||||
+|3|FOTO|Discord|Utilizado para fazer reuniões da sprint, fixar mensagens importantes, guardar links importantes e desenvolvimento colaborativo em tempo real.|
+|||||
+|4|FOTO|GitHub|Utilizado para armazenar os códigos desenvolvidos.|
+|||||
+|5|FOTO|Pipefy|Utilizado para gerenciamento do projeto. Usamos o Kanban em conjunto com o Scrum|
 
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/PlanoDeProjeto-InstitutoAdaLovelace0.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/PlanoDeProjeto-InstitutoAdaLovelace0.png" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-   <td>Telegram
-   </td>
-   <td>Utilizado para mensagens rápidas, fixar mensagens importantes,  guardar links importantes e marcar reuniões.
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>2
-   </td>
-   <td>
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/PlanoDeProjeto-InstitutoAdaLovelace1.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/PlanoDeProjeto-InstitutoAdaLovelace1.png" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-   <td>Drive
-   </td>
-   <td>Utilizado para guardar a documentação, planilhas, tabelas, resumos, relatórios, entre outros. 
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>3
-   </td>
-   <td>
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/PlanoDeProjeto-InstitutoAdaLovelace2.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/PlanoDeProjeto-InstitutoAdaLovelace2.png" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-   <td>Discord
-   </td>
-   <td>Utilizado para fazer reuniões da sprint, fixar mensagens importantes, guardar links importantes
-<p>
- e desenvolvimento colaborativo em tempo real.
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>4
-   </td>
-   <td>
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/PlanoDeProjeto-InstitutoAdaLovelace3.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/PlanoDeProjeto-InstitutoAdaLovelace3.png" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-   <td>GitHub
-   </td>
-   <td>Utilizado para armazenar os códigos desenvolvidos.
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>5
-   </td>
-   <td>
-
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/PlanoDeProjeto-InstitutoAdaLovelace4.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-<img src="images/PlanoDeProjeto-InstitutoAdaLovelace4.png" width="" alt="alt_text" title="image_tooltip">
-
-   </td>
-   <td>Pipefy
-   </td>
-   <td>Utilizado para gerenciamento do projeto. Usamos o Kanban em conjunto com o Scrum
-   </td>
-  </tr>
-</table>
 
 
 
@@ -1356,108 +236,18 @@ A comunicação entre os membros da equipe ocorrerá diariamente através das fe
 As reuniões mensais com o cliente serão marcadas através do Telegram ou via Email e, além disso, relatórios referente às atividades, assim como a ata, serão apresentados e disponibilizados para o cliente.
 
 
-<table>
-  <tr>
-   <td>#
-   </td>
-   <td>Parte interessada
-   </td>
-   <td>Meio
-   </td>
-   <td>Descrição
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>1
-   </td>
-   <td>Cliente
-   </td>
-   <td>Reuniões presenciais
-   </td>
-   <td>Reuniões mensais com o cliente para apresentar o andamento do projeto.
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>2
-   </td>
-   <td>Cliente
-   </td>
-   <td>Email
-   </td>
-   <td>Utilizado para dúvidas simples, marcar reuniões presenciais, enviar de relatórios, entre outros.
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>3
-   </td>
-   <td>Cliente
-   </td>
-   <td>Telegram
-   </td>
-   <td>Utilizado para dúvidas simples, marcar reuniões presenciais, enviar de relatórios, entre outros.
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>4
-   </td>
-   <td>Cliente
-   </td>
-   <td>Documento
-   </td>
-   <td>Serão disponibilizados os documentos de plano de projeto e documento visão para que o cliente possa acompanhar o desenvolvimento do projeto.
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-</table>
+|||||
+|--- |--- |--- |--- |
+|#|Parte interessada|Meio|Descrição|
+|||||
+|1|Cliente|Reuniões presenciais|Reuniões mensais com o cliente para apresentar o andamento do projeto.|
+|||||
+|2|Cliente|Email|Utilizado para dúvidas simples, marcar reuniões presenciais, enviar de relatórios, entre outros.|
+|||||
+|3|Cliente|Telegram|Utilizado para dúvidas simples, marcar reuniões presenciais, enviar de relatórios, entre outros.|
+|||||
+|4|Cliente|Documento|Serão disponibilizados os documentos de plano de projeto e documento visão para que o cliente possa acompanhar o desenvolvimento do projeto.|
+|||||
 
 
 
@@ -1471,202 +261,19 @@ No Registro das Partes Interessadas será especificado os indivíduos que necess
 
 ##     9.2.  Registro das Partes Interessadas
 
-<table>
-  <tr>
-   <td>
-#
-   </td>
-   <td>Parte interessada
-   </td>
-   <td>Categoria
-   </td>
-   <td>Grau de Poder
-   </td>
-   <td>Grau de Interesse
-   </td>
-   <td>Ação a ser tomada
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>1
-   </td>
-   <td>Eduardo da Silva Barbosa
-   </td>
-   <td>Equipe de desenvolvimento
-   </td>
-   <td>Médio
-   </td>
-   <td>Alto
-   </td>
-   <td>Desenvolver com atenção
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>2
-   </td>
-   <td>Taina da Silva Lima
-   </td>
-   <td>Equipe de desenvolvimento
-   </td>
-   <td>Médio
-   </td>
-   <td>Alto
-   </td>
-   <td>Desenvolver com atenção
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>3
-   </td>
-   <td>Rafael Pais Cardoso
-   </td>
-   <td>Equipe de gerenciamento
-   </td>
-   <td>Alto
-   </td>
-   <td>Alto
-   </td>
-   <td>Gerenciar com atenção
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>4
-   </td>
-   <td>Ricardo Bayer
-   </td>
-   <td>Equipe de desenvolvimento
-   </td>
-   <td>Médio
-   </td>
-   <td>Alto
-   </td>
-   <td>Desenvolver com atenção
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>4
-   </td>
-   <td>Instituto Ada Lovelace
-   </td>
-   <td>Cliente do projeto
-   </td>
-   <td>Alto
-   </td>
-   <td>Alto
-   </td>
-   <td>Gerenciar com atenção
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>5
-   </td>
-   <td>Paulo Pires
-   </td>
-   <td>CC
-   </td>
-   <td>Alto
-   </td>
-   <td>Alto
-   </td>
-   <td>Gerenciar com atenção
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-</table>
+|||||||
+|--- |--- |--- |--- |--- |--- |
+|#|Parte interessada|Categoria|Grau de Poder|Grau de Interesse|Ação a ser tomada|
+|||||||
+|1|Eduardo da Silva Barbosa|Equipe de desenvolvimento|Médio|Alto|Desenvolver com atenção|
+|||||||
+|2|Taina da Silva Lima|Equipe de desenvolvimento|Médio|Alto|Desenvolver com atenção|
+|||||||
+|3|Rafael Pais Cardoso|Equipe de gerenciamento|Alto|Alto|Gerenciar com atenção|
+|||||||
+|4|Ricardo Bayer|Equipe de desenvolvimento|Médio|Alto|Desenvolver com atenção|
+|||||||
+|4|Instituto Ada Lovelace|Cliente do projeto|Alto|Alto|Gerenciar com atenção|
+|||||||
+|5|Paulo Pires|CC|Alto|Alto|Gerenciar com atenção|
+|||||||
