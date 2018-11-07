@@ -1,8 +1,9 @@
+# Projeto_InstitutoAdaLovelace!
 Bem-vindo à wiki do Projeto_InstitutoAdaLovelace!
 
 Aqui estão organizados todos os Templates e Planos para o projeto elaborados por membros da MinervaSolutions - grupo de estudantes do 5º período da turma 2018/2 de Fundamentos da Engenharia de Software da Universidade Federal do Rio de Janeiro.
 
-Equipe
+# Equipe
 <table>
   <tr>
    <td><strong>Nome</strong>
@@ -17,7 +18,7 @@ Equipe
    </td>
    <td>Desenvolvedor
    </td>
-   <td> @eduardodsb
+   <td> [@eduardodsb](https://github.com/Eduardodsb)
    </td>
   </tr>
   <tr>
@@ -25,7 +26,7 @@ Equipe
    </td>
    <td>Gerente/Desenvolvedor
    </td>
-   <td>@cardosorf
+   <td>[@cardosorf](https://github.com/Cardosorf)
    </td>
   </tr>
   <tr>
@@ -33,7 +34,7 @@ Equipe
    </td>
    <td>Desenvolvedor
    </td>
-   <td>@tainaslima
+   <td>[@tainaslima](https://github.com/tainaslima)
    </td>
   </tr>
   <tr>
