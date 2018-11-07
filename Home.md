@@ -18,7 +18,7 @@ Aqui estão organizados todos os Templates e Planos para o projeto elaborados po
    </td>
    <td>Desenvolvedor
    </td>
-   <td> [@eduardodsb](https://github.com/Eduardodsb)
+   <td> <a href="https://github.com/Eduardodsb">@Eduardodsb</a>
    </td>
   </tr>
   <tr>
@@ -26,7 +26,7 @@ Aqui estão organizados todos os Templates e Planos para o projeto elaborados po
    </td>
    <td>Gerente/Desenvolvedor
    </td>
-   <td>[@cardosorf](https://github.com/Cardosorf)
+   <td> <a href="https://github.com/Cardosorf">@Cardosorf</a>
    </td>
   </tr>
   <tr>
@@ -34,7 +34,7 @@ Aqui estão organizados todos os Templates e Planos para o projeto elaborados po
    </td>
    <td>Desenvolvedor
    </td>
-   <td>[@tainaslima](https://github.com/tainaslima)
+   <td> <a href="https://github.com/tainaslima">@tainaslima</a>
    </td>
   </tr>
   <tr>
