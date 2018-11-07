@@ -1,4 +1,4 @@
-# Projeto Instituto Ada Lovelace!
+# Projeto Instituto Ada Lovelace
 Bem-vindo à wiki do Projeto_InstitutoAdaLovelace!
 <div align="justify">
 Aqui estão organizados todos os Templates e Planos para o projeto elaborados por membros da MinervaSolutions - grupo de estudantes do 5º período da turma 2018/2 de Fundamentos da Engenharia de Software da Universidade Federal do Rio de Janeiro.
