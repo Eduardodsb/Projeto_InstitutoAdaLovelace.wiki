@@ -1,7 +1,7 @@
-# Projeto Instituto Ada Lovelace
-Bem-vindo à wiki do Projeto_InstitutoAdaLovelace!
+# Projeto sigAda - Instituto Ada Lovelace
+Bem-vindo à wiki do projeto sigAda desenvolvido para o Instituto Ada Lovelace!
 <div align="justify">
-Aqui estão organizados todos os Templates e Planos para o projeto elaborados por membros da MinervaSolutions - grupo de estudantes do 5º período da turma 2018/2 de Fundamentos da Engenharia de Software da Universidade Federal do Rio de Janeiro.
+Aqui estão organizados todos os templates e planos para o projeto, elaborados pelos membros da Minerva Solutions - grupo de estudantes do 5º período da turma 2018/2 de Fundamentos da Engenharia de Software da Universidade Federal do Rio de Janeiro.
 </div>
 
 
@@ -54,5 +54,5 @@ O projeto tem como objetivo gerar um sistema que gerencie os dados administrativ
   </tr>
 </table>
 
-Acesse a barra lateral para navegar pelas páginas da Wiki do Projeto_InstitutoAdaLovelace.
+Acesse a barra lateral para navegar pelas páginas da Wiki do projeto sigAda.
 
