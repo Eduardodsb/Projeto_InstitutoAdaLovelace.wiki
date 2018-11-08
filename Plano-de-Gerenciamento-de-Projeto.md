@@ -216,18 +216,18 @@ A comunicação entre os membros da equipe ocorrerá diariamente através das fe
 </div>
 
 |||||
-|--- |--- |--- |--- |
+|:---:|:---: |:---: |---|
 |#|Logo|Ferramenta|Descrição|
 |||||
-|1| ![telegram-tile](https://user-images.githubusercontent.com/33110840/48164980-552c3880-e2cb-11e8-8c9d-3b841960f0bd.png) |Telegram|Utilizado para mensagens rápidas, fixar mensagens importantes,  guardar links importantes e marcar reuniões.|
+|1| <img src="https://user-images.githubusercontent.com/33110840/48164980-552c3880-e2cb-11e8-8c9d-3b841960f0bd.png" width="75" height="75"> |Telegram|Utilizado para mensagens rápidas, fixar mensagens importantes,  guardar links importantes e marcar reuniões.|
 |||||
-|2|![google_drive_logo](https://user-images.githubusercontent.com/33110840/48165099-ac320d80-e2cb-11e8-8371-7f9a7fa1ed13.png)|Drive|Utilizado para guardar a documentação, planilhas, tabelas, resumos, relatórios, entre outros.|
+|2|<img src="https://user-images.githubusercontent.com/33110840/48165099-ac320d80-e2cb-11e8-8371-7f9a7fa1ed13.png" width="75" height="75">|Drive|Utilizado para guardar a documentação, planilhas, tabelas, resumos, relatórios, entre outros.|
 |||||
-|3|![indice](https://user-images.githubusercontent.com/33110840/48165214-0af78700-e2cc-11e8-8a1c-b0f4cf09e696.png)|Discord|Utilizado para fazer reuniões da sprint, fixar mensagens importantes, guardar links importantes e desenvolvimento colaborativo em tempo real.|
+|3|<img src="https://user-images.githubusercontent.com/33110840/48165214-0af78700-e2cc-11e8-8a1c-b0f4cf09e696.png" width="80" height="80">|Discord|Utilizado para fazer reuniões da sprint, fixar mensagens importantes, guardar links importantes e desenvolvimento colaborativo em tempo real.|
 |||||
-|4|![github-mark](https://user-images.githubusercontent.com/33110840/48165317-5873f400-e2cc-11e8-8dc3-a4318b18ab4b.png)|GitHub|Utilizado para armazenar os códigos desenvolvidos.|
+|4|<img src="https://user-images.githubusercontent.com/33110840/48165317-5873f400-e2cc-11e8-8dc3-a4318b18ab4b.png" width="80" height="80">|GitHub|Utilizado para armazenar os códigos desenvolvidos.|
 |||||
-|5| ![pipefy](https://user-images.githubusercontent.com/33110840/48165371-7f322a80-e2cc-11e8-8488-33f1ac08dbed.png)|Pipefy|Utilizado para gerenciamento do projeto. Usamos o Kanban em conjunto com o Scrum|
+|5| <img src="https://user-images.githubusercontent.com/33110840/48165371-7f322a80-e2cc-11e8-8488-33f1ac08dbed.png" width="150" height="30">|Pipefy|Utilizado para gerenciamento do projeto. Usamos o Kanban em conjunto com o Scrum|
 
 
 
