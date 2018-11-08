@@ -179,7 +179,7 @@ Será feito um levantamento dos riscos que podem ocorrer ao longo do projeto. No
 ##     7.2.  Registro de Riscos
 
 |||||||
-|--- |--- |--- |--- |--- |--- |
+|--- |--- |--- |--- |--- |----------- |
 |#|Risco|Probabilidade|Impacto|Exposição|Plano de Resposta|
 |||||||
 |1|Inviabilidade de uma pessoa chave|Moderada|Grave|Atraso do cronograma|Dependendo do tempo e motivos dessa inviabilidade e a carga de trabalho que este possuía, contratar outra pessoa ou remanejar suas tarefas para outros funcionários|
