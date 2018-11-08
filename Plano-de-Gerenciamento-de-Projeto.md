@@ -45,21 +45,23 @@ O projeto tem como objetivo gerar um sistema que gerencie os dados administrativ
 # 3.  Gerenciamento do Tempo  
 ##     3.1.  Estratégia de Condução 
 <div align="justify">
-O cronograma do projeto será gerado no Pipefy[^1]. As tarefas, descrições e prazos poderão ser visualizadas nesta ferramenta. O cronograma será atualizado semanalmente com as modificações feitas pela equipe. Caso necessário, o replanejamento das tarefas semanais será alterado. Essa ferramenta também gera relatórios e métricas, que permitem um melhor planejamento e visualização do projeto por parte do gerente de projetos e da equipe.
+O cronograma do projeto será gerado no Pipefy. As tarefas, descrições e prazos poderão ser visualizadas nesta ferramenta. O cronograma será atualizado semanalmente com as modificações feitas pela equipe. Caso necessário, o replanejamento das tarefas semanais será alterado. Essa ferramenta também gera relatórios e métricas, que permitem um melhor planejamento e visualização do projeto por parte do gerente de projetos e da equipe.
 </div>
 
 
 ##     3.2.  Cronograma de Marcos 
 <div align="justify">
-O cronograma de marcos pode ser visualizado no seguinte link: [https://app.pipefy.com/pipes/592052/metrics](https://app.pipefy.com/pipes/592052/metrics)
-</div>
+O cronograma de marcos pode ser visualizado no seguinte link: </div>
+
+[https://app.pipefy.com/pipes/592052/metrics](https://app.pipefy.com/pipes/592052/metrics)
+
 
 
 ##     3.3.  Cronograma do Projeto
 <div align="justify">
-O cronograma do projeto pode ser acompanhado no seguinte link: [https://app.pipefy.com/pipes/592052](https://app.pipefy.com/pipes/592052)
-</div>
+O cronograma do projeto pode ser acompanhado no seguinte link: </div> 
 
+[https://app.pipefy.com/pipes/592052](https://app.pipefy.com/pipes/592052)
 
 # 4.  Gerenciamento do Custo
 ##     4.1.  Estratégia de Condução
