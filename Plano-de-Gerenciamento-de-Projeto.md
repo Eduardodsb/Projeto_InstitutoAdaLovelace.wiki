@@ -19,53 +19,53 @@
 
 # 2.  Introdução 
 ##     2.1.  Descrição do Projeto
-
+<div align="justify">
 Sistema de gerenciamento de dados administrativos da instituição de ensino Ada Lovelace. 
-
+</div>
 
 
 ##     2.2.  Justificativa
-
+<div align="justify">
 Ineficácia do atual sistema utilizado pela instituição Ada Lovelace. 
-
+</div>
 
 
 ##     2.3.  Benefícios
-
+<div align="justify">
 O projeto busca trazer para o Instituto Ada Lovelace o conforto de utilizar um sistema informatizado, de maneira que o acesso aos dados sejam feitos de maneira rápida. Ademais, com o sistema é possível manter os dados por mais tempo e de forma segura, e visualizá-los de modo que seja possível tomar decisões eficientes baseadas nos dados.
-
+</div>
 
 
 ##     2.4.  Objetivos
-
+<div align="justify">
 O projeto tem como objetivo gerar um sistema que gerencie os dados administrativos relacionado aos alunos, funcionários, suas relações com as diversas características dos ambientes escolares, como turmas, disciplinas, extensões e outros. Além disso, há o controle da entrada e saída de produtos comprados pelo Instituto, bem como o controle de bibliotecas e refeitórios.
-
+</div>
 
 
 # 3.  Gerenciamento do Tempo  
 ##     3.1.  Estratégia de Condução 
-
+<div align="justify">
 O cronograma do projeto será gerado no Pipefy[^1]. As tarefas, descrições e prazos poderão ser visualizadas nesta ferramenta. O cronograma será atualizado semanalmente com as modificações feitas pela equipe. Caso necessário, o replanejamento das tarefas semanais será alterado. Essa ferramenta também gera relatórios e métricas, que permitem um melhor planejamento e visualização do projeto por parte do gerente de projetos e da equipe.
-
+</div>
 
 
 ##     3.2.  Cronograma de Marcos 
-
+<div align="justify">
 O cronograma de marcos pode ser visualizado no seguinte link: [https://app.pipefy.com/pipes/592052/metrics](https://app.pipefy.com/pipes/592052/metrics)
-
+</div>
 
 
 ##     3.3.  Cronograma do Projeto
-
+<div align="justify">
 O cronograma do projeto pode ser acompanhado no seguinte link: [https://app.pipefy.com/pipes/592052](https://app.pipefy.com/pipes/592052)
-
+</div>
 
 
 # 4.  Gerenciamento do Custo
 ##     4.1.  Estratégia de Condução
-
+<div align="justify">
 O planejamento de custo será realizado na planilha abaixo e revisado semanalmente. Alterações no custo de recursos humanos e materiais serão feitas, caso seja necessário.
-
+</div>
 
 
 ##     4.2.  Orçamento do Projeto
@@ -105,9 +105,9 @@ O planejamento de custo será realizado na planilha abaixo e revisado semanalmen
 
 # 5.  Gerenciamento da Qualidade
 ##     5.1.  Estratégia de Condução
-
+<div align="justify">
 A garantia de qualidade será realizada observando os critérios de qualidade e aplicando as devidas correções até que esteja de acordo com os critérios adequados. 
-
+</div>
 
 
 ##     5.2.  Indicadores de Qualidade
@@ -141,9 +141,9 @@ A garantia de qualidade será realizada observando os critérios de qualidade e 
 
 # 6.  Gerenciamento das Aquisições
 ##     6.1.  Estratégia de Condução
-
+<div align="justify">
 Será feita aquisições de serviços virtuais e físicos, como cursos para os treinamentos, licença de softwares e contratação de funcionários terceirizados, caso necessário. Para tal, o funcionário que deseja algum serviço/material deve notificar o gerente do projeto, e este analisar a viabilidade dessa aquisição e, caso seja viável,  deve elaborar  um Protocolo de Aquisição (PA), a fim de acompanhar a execução/entrega dos serviços/produtos contratados. 
-
+</div>
 
 
 ##     6.2.  Lista de Aquisições
@@ -169,9 +169,9 @@ Será feita aquisições de serviços virtuais e físicos, como cursos para os t
 
 # 7.  Gerenciamento de Riscos 
 ##     7.1.  Estratégia de Condução
-
+<div align="justify">
 Será feito um levantamento dos riscos que podem ocorrer ao longo do projeto. Novos riscos podem ser adicionados caso, seja necessário. A estimativa da probabilidade e o impacto desses riscos para o desenvolvimento do projeto serão analisados e atualizados conforme for necessário.
-
+</div>
 
 
 ##     7.2.  Registro de Riscos
@@ -203,38 +203,38 @@ Será feito um levantamento dos riscos que podem ocorrer ao longo do projeto. No
 
 
 ##     8.1.  Introdução
-
+<div align="justify">
 Será feito um levantamento das informações necessárias às partes interessadas envolvidas no projeto, bem como o meio pelo qual tais informações serão transmitidas, gerando, assim, um retorno rápido e prático para a tomada de decisão do projeto. Essas informações estarão disponíveis no Plano de Comunicação que será atualizado conforme a necessidade.
-
+</div>
 
 
 ##     8.2.  Plano de Comunicação Interno
-
+<div align="justify">
 A comunicação entre os membros da equipe ocorrerá diariamente através das ferramentas apresentadas na tabela abaixo. Além disso, reuniões semanais serão marcadas no Telegram e realizadas via chamadas no Discord para um melhor gerenciamento do projeto.
-
+</div>
 
 |||||
 |--- |--- |--- |--- |
 |#|Logo|Ferramenta|Descrição|
 |||||
-|1|FOTO|Telegram|Utilizado para mensagens rápidas, fixar mensagens importantes,  guardar links importantes e marcar reuniões.|
+|1| ![telegram-tile](https://user-images.githubusercontent.com/33110840/48164980-552c3880-e2cb-11e8-8c9d-3b841960f0bd.png) |Telegram|Utilizado para mensagens rápidas, fixar mensagens importantes,  guardar links importantes e marcar reuniões.|
 |||||
-|2|FOTO|Drive|Utilizado para guardar a documentação, planilhas, tabelas, resumos, relatórios, entre outros.|
+|2|![google_drive_logo](https://user-images.githubusercontent.com/33110840/48165099-ac320d80-e2cb-11e8-8371-7f9a7fa1ed13.png)|Drive|Utilizado para guardar a documentação, planilhas, tabelas, resumos, relatórios, entre outros.|
 |||||
-|3|FOTO|Discord|Utilizado para fazer reuniões da sprint, fixar mensagens importantes, guardar links importantes e desenvolvimento colaborativo em tempo real.|
+|3|![indice](https://user-images.githubusercontent.com/33110840/48165214-0af78700-e2cc-11e8-8a1c-b0f4cf09e696.png)|Discord|Utilizado para fazer reuniões da sprint, fixar mensagens importantes, guardar links importantes e desenvolvimento colaborativo em tempo real.|
 |||||
-|4|FOTO|GitHub|Utilizado para armazenar os códigos desenvolvidos.|
+|4|![github-mark](https://user-images.githubusercontent.com/33110840/48165317-5873f400-e2cc-11e8-8dc3-a4318b18ab4b.png)|GitHub|Utilizado para armazenar os códigos desenvolvidos.|
 |||||
-|5|FOTO|Pipefy|Utilizado para gerenciamento do projeto. Usamos o Kanban em conjunto com o Scrum|
+|5| ![pipefy](https://user-images.githubusercontent.com/33110840/48165371-7f322a80-e2cc-11e8-8488-33f1ac08dbed.png)|Pipefy|Utilizado para gerenciamento do projeto. Usamos o Kanban em conjunto com o Scrum|
 
 
 
 
 
 ##     8.3.  Plano de Comunicação Externo
-
+<div align="justify">
 As reuniões mensais com o cliente serão marcadas através do Telegram ou via Email e, além disso, relatórios referente às atividades, assim como a ata, serão apresentados e disponibilizados para o cliente.
-
+</div>
 
 |||||
 |--- |--- |--- |--- |
@@ -254,9 +254,9 @@ As reuniões mensais com o cliente serão marcadas através do Telegram ou via E
 
 # 9.  Gerenciamento das Partes Interessadas
 ##     9.1.  Estratégia de Condução
-
+<div align="justify">
 No Registro das Partes Interessadas será especificado os indivíduos que necessitam de alguma informação relevante para o desenvolvimento da sua atividade.
-
+</div>
 
 
 ##     9.2.  Registro das Partes Interessadas
